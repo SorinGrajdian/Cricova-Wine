@@ -326,4 +326,15 @@
 
         .submit-button:hover {
             background: #600030;
+        }
+        
+ footer {
+            padding: 40px 50px;
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
         }        
