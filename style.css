@@ -87,6 +87,51 @@
             transform: translateY(-3px);
             box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
         }
+
+.about {
+            padding: 100px 50px;
+            background: #f9f9f9;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-image {
+            flex: 1;
+            height: 400px;
+            background: linear-gradient(135deg, #5c3a21 0%, #8b6534 100%);
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image::before {
+            content: '🍷';
+            font-size: 150px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.3;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-content h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #400020;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        
 .products {
             padding: 100px 50px;
             background: white;
